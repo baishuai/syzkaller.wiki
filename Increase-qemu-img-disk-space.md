@@ -50,5 +50,6 @@ errno 28 表示磁盘空间不足，在syzkaller邮件列表里也能搜到此�
 
 ## 参考
 
-https://gist.github.com/larsks/3933980
+https://gist.github.com/larsks/3933980  
+
 https://serverfault.com/questions/324281/how-do-you-increase-a-kvm-guests-disk-space
