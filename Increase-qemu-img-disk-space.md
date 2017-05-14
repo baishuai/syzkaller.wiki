@@ -47,3 +47,8 @@ errno 28 表示磁盘空间不足，在syzkaller邮件列表里也能搜到此�
 
 是否直接过滤掉此类出错信息？
 即使出错虚拟机崩溃，syzkaller的重启大法也能很好地处理
+
+## 参考
+
+https://gist.github.com/larsks/3933980
+https://serverfault.com/questions/324281/how-do-you-increase-a-kvm-guests-disk-space
